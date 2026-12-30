@@ -5,10 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lab Life - Ling Lab | Xiamen University</title>
     <meta name="description" content="Lab life and activities at Ling Lab, Xiamen University">
-    <link rel="stylesheet" href="css/style.css?v=20261009g">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="images/webp/bg-lab-window.webp">
+    <link rel="stylesheet" href="css/style.css?v=20261230a">
     <style>
         /* Lab Life Gallery Styles */
         .photo-grid {
@@ -126,40 +124,40 @@
             <h2>📸 Gallery</h2>
             <div class="photo-grid-wide" id="photo-gallery">
                 <div class="photo-card-wide">
-                    <img src="images/botanical-garden-picnic.jpg" alt="Autumn picnic at Xiamen Botanical Garden">
+                    <img src="images/botanical-garden-picnic.jpg" alt="Autumn picnic at Xiamen Botanical Garden" loading="lazy" decoding="async">
                     <div class="photo-caption">🌳 Autumn outing at Xiamen Botanical Garden — November 21, 2026. All graduate students gathered for a picnic on the lawn together! 🧺</div>
                 </div>
                 <a href="csha-workshop-2026.html" class="photo-card-wide" style="text-decoration: none; display: block; color: inherit;">
-                    <img src="images/csha-workshop-05.jpg" alt="CSHA Workshop album">
+                    <img src="images/webp/csha-workshop-05.webp" alt="CSHA Workshop album" loading="lazy" decoding="async">
                     <div class="photo-caption">🧫 <strong>CSHA Workshop — Synthetic Microbiology Beyond Containment</strong> (Suzhou, Oct 25–29, 2026). Poster sessions, group photos, and two Poster Prizes for Feena Zhu &amp; Yu-Hang Zhang! <strong>Click to view the full album (10 photos) →</strong></div>
                 </a>
                 <div class="photo-card-wide">
-                    <img src="images/teachers-day-2026.jpg" alt="Teacher's Day 2026 group photo">
+                    <img src="images/webp/teachers-day-2026.webp" alt="Teacher's Day 2026 group photo" loading="lazy" decoding="async">
                     <div class="photo-caption">🍰 Happy Teacher's Day! — September 10, 2026. Celebrating with cake and the whole Ling Lab. (Clearly the boys and girls staged their own sides of the room… 😄) Wishing everyone a wonderful semester ahead! 🎉</div>
                 </div>
 
                 <div class="photo-card-wide">
-                    <img src="images/gaocaixia-visit.jpg" alt="高彩霞研究员访问实验室">
+                    <img src="images/webp/gaocaixia-visit.webp" alt="高彩霞研究员访问实验室" loading="lazy" decoding="async">
                     <div class="photo-caption">🧬 Visit from Dr. Caixia Gao — July 18, 2026. Dr. Caixia Gao from the Institute of Genetics and Developmental Biology, Chinese Academy of Sciences, visited the Ling Lab. Group photo with Dr. Chen Ling. 🧬</div>
                 </div>
                 <div class="photo-card-wide">
-                    <img src="images/yuan-yuan-last-day.jpg" alt="Yuan Yuan's last day in the lab">
+                    <img src="images/webp/yuan-yuan-last-day.webp" alt="Yuan Yuan's last day in the lab" loading="lazy" decoding="async">
                     <div class="photo-caption">Yuan Yuan's last day in the lab — officially the last day as a member of the Ling Lab before heading to Nanjing GeneIII Biotech. Thank you for all the wonderful memories, Yuki! 🎉🧪</div>
                 </div>
                 <div class="photo-card-wide">
-                    <img src="images/three-authors-phalobe.jpg" alt="Co-first authors of pHaloBE/pHaloFM paper">
+                    <img src="images/webp/three-authors-phalobe.webp" alt="Co-first authors of pHaloBE/pHaloFM paper" loading="lazy" decoding="async">
                     <div class="photo-caption">Co-first authors of our pHaloBE/pHaloFM paper published in <i>Metabolic Engineering</i> — Yu-Hang Zhang, Yuan Yuan (creator of pHaloBE, graduated 2026), and Bai-Tao Chen. Yuan Yuan's contributions to pHaloBE development and Bai-Tao's analysis work were instrumental to this study. 🧬</div>
                 </div>
                 <div class=photo-card-wide>
-                    <img src="images/graduation-yuan-yuan-zihan.jpg" alt="Graduation celebration - Yuan Yuan and Zi-Han">
+                    <img src="images/webp/graduation-yuan-yuan-zihan.webp" alt="Graduation celebration - Yuan Yuan and Zi-Han" loading="lazy" decoding="async">
                     <div class="photo-caption">🎓 Celebrating Yuan Yuan's graduation and Zi-Han's new journey! After completing her master's in our lab, Yuan Yuan will embark on the next chapter of her career, while Zi-Han continues as a PhD student in the Ling Lab. Wishing both of them all the best in their future endeavors! 🎉</div>
                 </div>
                 <div class="photo-card-wide">
-                    <img src="images/yuan-yuan-defense.jpg" alt="Yuan Yuan's master's thesis defense">
+                    <img src="images/yuan-yuan-defense.jpg" alt="Yuan Yuan's master's thesis defense" loading="lazy" decoding="async">
                     <div class="photo-caption">🎉 Yuan Yuan successfully passed her master's thesis defense on May 27, 2026 — the first graduate from our lab! Congratulations, and best wishes for the journey ahead.</div>
                 </div>
                 <div class="photo-card-wide">
-                    <img src="images/lab-life-meeting-fuzhou.jpg" alt="Group meeting in Fuzhou, Aug 2024">
+                    <img src="images/lab-life-meeting-fuzhou.jpg" alt="Group meeting in Fuzhou, Aug 2024" loading="lazy" decoding="async">
                     <div class="photo-caption">With Yuan Yuan, Bai-Tao, and PhD supervisor Prof. Guo-Qiang Chen at a meeting in Fuzhou — August 3–4, 2024 🧬</div>
                 </div>
             </div>
@@ -194,5 +192,6 @@
             </div>
         </div>
     </footer>
+<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
